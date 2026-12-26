@@ -1,5 +1,5 @@
 // يفتح «معين» من الجهاز فورًا، ثم يجلب النسخة الأحدث في الخلفية للمرة الجاية
-const C = "moeen-1", SHELL = ["./", "icon.png", "crops.png"];
+const C = "moeen-1", SHELL = ["./", "icon.png", "crops.png", "raghwa.png"];
 self.addEventListener("install", e => { self.skipWaiting(); e.waitUntil(caches.open(C).then(c => c.addAll(SHELL))); });
 self.addEventListener("activate", e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x !== C).map(x => caches.delete(x)))).then(() => self.clients.claim())));
 self.addEventListener("fetch", e => {
