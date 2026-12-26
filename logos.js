@@ -3,6 +3,9 @@
 var LOGOS=`crops.png|CROPS|=TAHMIS
 twin.png|=TWIN|TWIN CAFE|TWIN COFFEE
 raghwa.png~ffffff~82|RAKWA|RAGHWA
+a:Purple221/v4/3e/fb/13/3efb132a-ba44-3d9f-435e-c3c61d142170/AppIcon-0-0-1x_U007ephone-0-1-85-220.png|JAWWY
+a:Purple211/v4/45/19/10/45191002-1cdc-9d46-2a4f-979096b8cabe/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-0-85-220.png|MYSTC|=MY STC
+a:Purple211/v4/25/b9/46/25b94635-0aba-79f9-c2bf-1700554835fb/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png|ABSHER
 a:Purple221/v4/3c/68/fe/3c68feea-f0ae-b2f7-7b38-1261986b06bf/AppIcon-0-1x_U007epad-0-1-0-0-85-220-0.png|DUNKIN
 a:Purple211/v4/5f/c5/44/5fc544ce-1b07-58ab-aacd-fad6cd6330bc/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png|HALF MILLION
 a:Purple211/v4/49/d1/69/49d169b8-23fa-315a-b824-b120d56c5b6b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png|KUDU
