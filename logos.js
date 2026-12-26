@@ -59,7 +59,7 @@ unitedpharmacy.sa~~72~50~50|UNITED PHARMAC
 lemon.sa~~85~49~50|LEMON PHARMAC
 hmg.com~cf1039~103~50~49|SULAIMAN AL HABIB|SULAIMAN ALHABIB|=HMG
 mouwasat.com~~76~49~51|MOUWASAT
-aldrees.com~01a5e5~110~50~50|ALDREES|DREES
+aldrees.png~01a5e5~110~50~50|ALDREES|DREES
 sasco.com.sa~028e9a|SASCO
 petromin.com~~72~50~50|PETROMIN
 naft.sa~~128~51~50|=NAFT

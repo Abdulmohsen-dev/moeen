@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="ar" dir="rtl" data-v="17"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>معين</title>
+<!DOCTYPE html><html lang="ar" dir="rtl" data-v="18"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>معين</title>
 <meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="معين">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'self' 'unsafe-inline';style-src 'unsafe-inline' https://fonts.googleapis.com;font-src https://fonts.gstatic.com;img-src 'self' https://is1-ssl.mzstatic.com https://www.google.com https://*.gstatic.com;connect-src https://script.google.com https://script.googleusercontent.com;worker-src 'self';base-uri 'none';form-action 'none'">
 <link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
@@ -103,11 +103,14 @@ h+='<div class="ed" style="align-items:center"><label for="st">يوم نزول �
 return h+'<button class="add" id="fsave">حفظ الالتزامات</button>'}
 // الخط تحت «معين» هو الباقي من ميزانيتك، ويصير أحمر إذا تجاوزتها
 function line(){var l=D.budget>0?(D.budget-D.spent)/D.budget:0,p=l<0?100:Math.min(100,Math.round(l*100)),e=$("lft");e.style.width=p+"%";e.className=l<0?"o":"";$("brand").setAttribute("aria-label",l<0?"معين، تجاوزت الميزانية":"معين، باقي "+p+"% من الميزانية")}
+// شعار ما وصل: نمسح النسخة الخربانة ونجرب مصدر ثاني قبل ما نرجع لأيقونة البند
+function miss(g){var u=g.src,d=/[?&]domain=([^&]+)/.exec(u);if(window.caches)caches.open("moeen-2").then(function(c){c.delete(u)}).catch(function(){});
+if(d)g.src="https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=128&url=http://"+d[1];else g.remove()}
 function show(go){line();$("app").innerHTML=tab==="h"?home():tab==="o"?ops():tab==="f"?'<h2 style="margin-top:0">الالتزامات</h2>'+(fix()||'<p class="mute">ما فيه التزامات. أضفها من الميزانية.</p>')+'<p class="mute">للتعديل أو الإضافة: الميزانية، ثم الالتزامات الثابتة.</p>':bud();
 document.querySelector("nav").hidden=false;
 document.querySelectorAll("nav button").forEach(function(b){if(b.dataset.t===tab)b.setAttribute("aria-current","page");else b.removeAttribute("aria-current")});move();
 document.querySelectorAll("[data-t]").forEach(function(b){b.onclick=function(){tab=b.dataset.t;show(b.dataset.go);if(!b.dataset.go)scrollTo(0,0)}});
-document.querySelectorAll(".ic img").forEach(function(g){var f=function(){if(g.naturalWidth>=32){g.parentNode.style.background=g.dataset.b;g.parentNode.classList.add("lg")}else g.remove()};g.onload=f;g.onerror=function(){g.remove()};if(g.complete)f()});
+document.querySelectorAll(".ic img").forEach(function(g){var f=function(){if(g.naturalWidth>=32){g.parentNode.style.background=g.dataset.b;g.parentNode.classList.add("lg")}else miss(g)};g.onload=f;g.onerror=function(){miss(g)};if(g.complete)f()});
 document.querySelectorAll(".op select").forEach(function(s){s.onchange=function(){if(s.value)pick(s.dataset.i,s.value)}});
 document.querySelectorAll("[data-f]").forEach(function(b){b.onclick=function(){tick(b.dataset.f)}});
 document.querySelectorAll("[data-c]").forEach(function(b){b.onclick=function(){pick(b.dataset.i,b.dataset.c)}});
