@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>معين</title>
+<!DOCTYPE html><html lang="ar" dir="rtl" data-v="12"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>معين</title>
 <meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="معين">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'self' 'unsafe-inline';style-src 'unsafe-inline' https://fonts.googleapis.com;font-src https://fonts.gstatic.com;img-src 'self' https://is1-ssl.mzstatic.com https://www.google.com https://*.gstatic.com;connect-src https://script.google.com https://script.googleusercontent.com;worker-src 'self';base-uri 'none';form-action 'none'">
 <link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
@@ -65,7 +65,8 @@ return memo[n]=g}
 function img(g){var a=g.split("~"),u=a[0],f=/^a:|\.png$/.test(u),s=+a[2]||(a[1]||f?100:72),x=+a[3]||50,y=+a[4]||50;
 u=u.slice(0,2)==="a:"?"https://is1-ssl.mzstatic.com/image/thumb/"+u.slice(2)+"/144x144bb.jpg":f?u:"https://www.google.com/s2/favicons?sz=128&domain="+encodeURIComponent(u);
 return '<img alt="" referrerpolicy="no-referrer" data-b="#'+(a[1]||"fff")+'" style="width:'+s+'%;height:'+s+'%;left:'+(50-x*s/100)+'%;top:'+(50-y*s/100)+'%" src="'+esc(u)+'">'}
-function icon(t){var k=kind(t.category),g=logo(t.merchant);
+function icon(t){if(t.dir==="in")return '<span class="ic" aria-hidden="true" style="background:#c9efd0">'+svg(["","","M4 8h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2zM4 8a2 2 0 0 1 2-2h10M12 11.2v5.6M9.2 14h5.6"],26)+'</span>';
+var k=kind(t.category),g=logo(t.merchant);
 return '<span class="ic" aria-hidden="true" style="background:'+k[1]+'">'+(t.category===NO?esc(t.merchant.charAt(0).toUpperCase()):svg(k,24))+(g?img(g):"")+'</span>'}
 function now(){return new Date(Date.now()+108e5).toISOString().slice(0,10)}
 function gap(a,b){return Math.round((Date.parse(b)-Date.parse(a))/864e5)}
@@ -126,5 +127,11 @@ document.addEventListener("visibilitychange",function(){if(!document.hidden&&D&&
 (function(){var h=link(location.hash)||link(localStorage.getItem("moeen")||""),c;if(!h){ask("الصق رابط «معين» القديم كامل. ينحفظ في جهازك بس.");return}
 if(localStorage.getItem("moeen")!==h){localStorage.clear();localStorage.setItem("moeen",h)}
 try{c=JSON.parse(localStorage.getItem("moeen-last"))}catch(e){}if(c){D=c;show()}call("apiLoad",[],set)})();
-if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js");
+// كل ما انفتح «معين» أو رجعت له يسأل عن نسخة أحدث، ويفتحها بنفسه إذا ما كنت تكتب
+if("serviceWorker" in navigator)(function(){var s=navigator.serviceWorker,wait=0;
+function ask(){s.ready.then(function(r){r.active.postMessage({v:document.documentElement.dataset.v})})}
+function open(){if(busy||tab==="b"||$("ln")){setTimeout(open,1000);return}location.reload()}
+s.onmessage=function(e){if(e.data==="new"&&!wait){wait=1;open()}};
+s.register("sw.js").then(function(r){ask();document.addEventListener("visibilitychange",function(){if(!document.hidden){r.update().catch(function(){});ask()}})});
+if(location.search)history.replaceState(null,"","./")})();
 </script></body></html>
