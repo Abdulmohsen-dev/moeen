@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="ar" dir="rtl" data-v="25"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>معين</title>
+<!DOCTYPE html><html lang="ar" dir="rtl" data-v="26"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>معين</title>
 <meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="معين">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'self' 'unsafe-inline';style-src 'unsafe-inline' https://fonts.googleapis.com;font-src https://fonts.gstatic.com;img-src 'self' https://is1-ssl.mzstatic.com https://www.google.com https://*.gstatic.com;connect-src https://script.google.com https://script.googleusercontent.com;worker-src 'self';base-uri 'none';form-action 'none'">
 <link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
@@ -118,7 +118,7 @@ return h+'<button class="add" id="fsave">حفظ الالتزامات</button>'}
 function line(){var l=D.budget>0?(D.budget-D.spent)/D.budget:0,p=l<0?100:Math.min(100,Math.round(l*100)),e=$("lft");e.style.width=p+"%";e.className=l<0?"o":"";$("brand").setAttribute("aria-label",l<0?"معين، تجاوزت الميزانية":"معين، باقي "+p+"% من الميزانية")}
 // شعار ما وصل: نمسح النسخة الخربانة ونجرب مصدر ثاني قبل ما نرجع لأيقونة البند
 function miss(g){var u=g.src,d=/[?&]domain=([^&]+)/.exec(u);if(window.caches)caches.open("moeen-2").then(function(c){c.delete(u)}).catch(function(){});
-if(d)g.src="https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=128&url=http://"+d[1];else g.remove()}
+if(d)g.src="https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=128&url=http://"+d[1];else if(u.indexOf("/144x144bb.jpg")>0)g.src=u.replace("144x144bb.jpg","128x128bb.png");else g.remove()}
 function pics(){document.querySelectorAll(".ic img").forEach(function(g){var f=function(){if(g.naturalWidth>=32){g.parentNode.style.background=g.dataset.b;g.parentNode.classList.add("lg")}else miss(g)};g.onload=f;g.onerror=function(){miss(g)};if(g.complete)f()})}
 // الضغط على بند يكبّره لين يملا الشاشة: أيام الشهر، ثم المتاجر، ثم عمليات كل يوم. لمس يوم أو متجر يفلتر الباقي
 var W=null,DN=["الأحد","الاثنين","الثلاثاء","الأربعاء","الخميس","الجمعة","السبت"],calm=matchMedia("(prefers-reduced-motion:reduce)");
