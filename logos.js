@@ -1,6 +1,7 @@
 // شعارات المتاجر. كل سطر: مصدر الشعار~لون الخلفية~الحجم~مركز الشعار أفقي~عمودي، ثم اسم المتجر كما يظهر في رسالة البنك.
 // علامة = تعني الاسم كامل، و a: تعني أيقونة تطبيق
 var LOGOS=`crops.png|CROPS|=TAHMIS
+hatab.png~24331c|=AFRAN|AFRAN ALHATAB|AFRAN AL HATAB|ALHATAB|AL HATAB|HATAB FOODS
 twin.png|=TWIN|TWIN CAFE|TWIN COFFEE
 raghwa.png~ffffff~82|RAKWA|RAGHWA
 a:Purple221/v4/3e/fb/13/3efb132a-ba44-3d9f-435e-c3c61d142170/AppIcon-0-0-1x_U007ephone-0-1-85-220.png~4b4d58~165~50~69|JAWWY
