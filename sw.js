@@ -1,5 +1,5 @@
 // يفتح «معين» من الجهاز فورًا. الصفحة ترسل رقم نسختها، وإذا فيه أحدث نحفظها ونخبرها تفتحها
-const C = "moeen-2", SHELL = ["./", "icon.png", "crops.png", "raghwa.png", "logos.js"];
+const C = "moeen-2", SHELL = ["./", "icon.png", "crops.png", "raghwa.png", "twin.png", "logos.js"];
 const HOME = new URL("./", self.registration.scope).href;
 const fill = c => c.addAll(SHELL.map(u => new Request(u, { cache: "reload" })));
 self.addEventListener("install", e => { self.skipWaiting(); e.waitUntil(caches.open(C).then(fill)); });
