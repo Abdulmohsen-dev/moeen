@@ -20,7 +20,7 @@ a:Purple211/v4/7e/32/e7/7e32e7a0-8965-5085-ef52-6373dd985311/AppIcon-0-0-1x_U007
 a:Purple211/v4/79/73/78/797378d9-a9ec-ae13-7bd7-5c62218fcf4c/AppIcon-1-0-0-1x_U007emarketing-0-8-0-sRGB-0-85-220.png|NATIONAL WATER|=NWC
 a:Purple221/v4/ee/3a/fb/ee3afb57-abf7-0af7-ad10-af51b3ea92fe/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png|SAUDI ELECTRIC|SAUDI ENERGY|ALKAHRABA
 a:Purple221/v4/09/fd/da/09fdda09-eb85-234c-752b-65bcd7f6f806/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png|ARAMEX
-a:Purple221/v4/ba/2d/2e/ba2d2e2c-1601-2bb4-4fa3-b21cc36ee4b6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png|OTHAIM MARKET|ALOTHAIM MARKET|=OTHAIM|=ALOTHAIM
+a:Purple221/v4/ba/2d/2e/ba2d2e2c-1601-2bb4-4fa3-b21cc36ee4b6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png|OTHAIM MARKET|ALOTHAIM MARKET|=OTHAIM|=ALOTHAIM|=AL
 a:Purple221/v4/23/2f/43/232f435a-134a-6d3c-19c4-89b50bf25852/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png|WHATSAPP
 a:Purple211/v4/a0/c4/e4/a0c4e4c5-3e9e-e444-ef2f-c46b487cf9c8/AppIcon-0-0-1x_U007emarketing-0-11-0-sRGB-85-220.png|HHR|HARAMAIN HIGH
 a:Purple221/v4/37/f6/cd/37f6cd70-e5eb-0069-4b2b-47b45444bd60/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png|=SNB|=ALAHLI|ALAHLI BANK
