@@ -51,7 +51,7 @@ thechefz.co~dc674e|THE CHEFZ|CHEFZ
 panda.com.sa~~100~50~50|=PANDA|PANDA RETAIL|HYPERPANDA|HYPER PANDA
 tamimimarkets.com~ee1b22~103~50~50|TAMIMI
 danube.sa~9dfb7f|DANUBE
-farm.com.sa~~90~49~52|=FARM|FARM SUPERSTORE
+farm.com.sa~~90~49~52|=FARM|FARM SUPERSTORE|=SAUDI MARKETING|SAUDI MARKETING CO
 carrefourksa.com~~72~50~50|CARREFOUR
 bindawood.com~~72~50~51|BINDAWOOD|BIN DAWOOD
 gcc.luluhypermarket.com~~100~50~50|LULU
